@@ -3,19 +3,19 @@
     {
       "name": "2412",
       "highest_price": 166.5,
-      "close": 165.0,
+      "close": 162.5,
       "roc": 0.09278350515463907
     },
     {
       "name": "2395",
-      "highest_price": 617.0,
-      "close": 617.0,
+      "highest_price": 618.0,
+      "close": 618.0,
       "roc": -0.12481426448736999
     },
     {
       "name": "3017",
       "highest_price": 3020.0,
-      "close": 3020.0,
+      "close": 2900.0,
       "roc": -0.013071895424836555
     }
   ]
