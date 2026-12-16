@@ -2,20 +2,20 @@
   "position_list": [
     {
       "name": "2412",
-      "highest_price": 172.5,
-      "close": 172.5,
+      "highest_price": 173.5,
+      "close": 173.5,
       "roc": 0.09278350515463907
     },
     {
       "name": "2395",
-      "highest_price": 676.0,
-      "close": 660.0,
+      "highest_price": 687.0,
+      "close": 687.0,
       "roc": -0.12481426448736999
     },
     {
       "name": "3661",
-      "highest_price": 4160.0,
-      "close": 4090.0,
+      "highest_price": 4495.0,
+      "close": 4495.0,
       "roc": 0.1095890410958904
     }
   ]
